@@ -73,3 +73,61 @@ if __name__ == "__main__":
     print(pay.groupby(["gateway", "status"]).size())
     print("\npayments paid_at range (IST):", pay["paid_at"].min(), "->", pay["paid_at"].max())
     print("orders created_at range (IST):", orders["created_at"].min(), "->", orders["created_at"].max())
+
+
+# ---------- settlements, refunds, COD, bank ----------
+
+def load_settlements():
+    """Both gateways' payout lines in one table. net = amount - fee - tax (paise).
+    Refunds and adjustments already come in negative."""
+    rz = _read("razorpay_settlements.csv")
+    rz_df = pd.DataFrame({
+        "settlement_id": rz["settlement_id"],
+        "gateway": "razorpay",
+        "kind": rz["type"],                                   # payment / refund / adjustment
+        "entity_id": rz["entity_id"],
+        "net": rz["amount"].astype("int64") - rz["fee"].astype("int64") - rz["tax"].astype("int64"),
+        "settled_on": pd.to_datetime(rz["settled_on"], format="%Y-%m-%d"),
+        "utr": rz["utr"],
+    })
+    cf = _read("cashfree_settlements.csv")
+    cf_df = pd.DataFrame({
+        "settlement_id": cf["settlement_id"],
+        "gateway": "cashfree",
+        "kind": cf["transfer_type"].str.lower(),
+        "entity_id": cf["reference_id"],
+        "net": rupees_to_paise(cf["amount"]) - rupees_to_paise(cf["service_charge"]) - rupees_to_paise(cf["service_tax"]),
+        "settled_on": pd.to_datetime(cf["settlement_date"], format="%d/%m/%Y"),
+        "utr": cf["utr_no"],
+    })
+    return pd.concat([rz_df, cf_df], ignore_index=True)
+
+
+def load_refunds():
+    df = _read("refunds.csv")
+    df["amount"] = rupees_to_paise(df["amount"])
+    return df
+
+
+def load_chargebacks():
+    df = _read("chargebacks.csv")
+    df["amount"] = rupees_to_paise(df["amount"])
+    return df
+
+
+def load_cod():
+    df = _read("cod_remittances.csv")
+    df["cod_collected"] = rupees_to_paise(df["cod_collected"])
+    df["remitted_amount"] = rupees_to_paise(df["remitted_amount"])
+    df["remittance_date"] = pd.to_datetime(df["remittance_date"], format="%Y-%m-%d")
+    return df
+
+
+def load_bank():
+    df = _read("bank_statement.csv")
+    df["date"] = pd.to_datetime(df["date"], format="%d-%b-%Y")
+    df["credit"] = rupees_to_paise(df["credit"].fillna("0"))
+    df["debit"] = rupees_to_paise(df["debit"].fillna("0"))
+    # the middle part of 'NEFT/<UTR>/NAME' or 'IMPS/<ref>/NAME' is the reference we match on
+    df["ref"] = df["narration"].str.split("/").str[1]
+    return df

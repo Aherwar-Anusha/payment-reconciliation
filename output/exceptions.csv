@@ -1,0 +1,75 @@
+issue_type,order_id,payment_id,amount,explanation
+SETTLEMENT_NOT_IN_BANK,,setl_t7rhN3EfRde7,79720.43,Razorpay settlement UTR231010945975 has no matching credit in the bank statement.
+PAID_WITHOUT_PAYMENT,PG104298,,2877.6,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG104781,,2548.3,Store marks this prepaid order as paid but no successful gateway payment exists.
+COD_NOT_REMITTED,PG101225,,2548.3,COD order was delivered over 10 days ago but no courier remittance has arrived.
+DUPLICATE_PAYMENT,PG102291,8607803914,2427.3,Order was charged more than once; this is a repeat charge on cashfree.
+PAID_WITHOUT_PAYMENT,PG103575,,2038.3,Store marks this prepaid order as paid but no successful gateway payment exists.
+DUPLICATE_PAYMENT,PG103813,pay_GGr4yY3pfPseKX,1917.6,Order was charged more than once; this is a repeat charge on razorpay.
+COD_NOT_REMITTED,PG103598,,1598.0,COD order was delivered over 10 days ago but no courier remittance has arrived.
+COD_NOT_REMITTED,PG100388,,1499.0,COD order was delivered over 10 days ago but no courier remittance has arrived.
+PAID_WITHOUT_PAYMENT,PG102879,,1497.0,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG102503,,1497.0,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG101121,,1438.2,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG102851,,1278.4,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG104491,,1278.4,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG104295,,1199.0,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAYMENT_NOT_SETTLED,PG101424,pay_kSghNrLCKVs4S6,1199.0,Payment was captured but never appeared in any razorpay settlement.
+REFUND_FAILED,PG104189,9639052986,1198.5,"Refund rfnd_sfGP2HF2pVsJ failed, so the customer has not been paid back."
+DUPLICATE_PAYMENT,PG101955,3800960584,1198.5,Order was charged more than once; this is a repeat charge on cashfree.
+PAID_WITHOUT_PAYMENT,PG100439,,1198.5,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG104673,,1098.0,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAYMENT_WITHOUT_ORDER,PG953665,pay_5bvnNByBysqCRi,1098.0,A successful razorpay payment refers to an order that is not in the store.
+PAYMENT_NOT_SETTLED,PG104827,7100124334,1098.0,Payment was captured but never appeared in any cashfree settlement.
+PAYMENT_NOT_SETTLED,PG100231,3889041823,1017.45,Payment was captured but never appeared in any cashfree settlement.
+PAID_WITHOUT_PAYMENT,PG103692,,999.0,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAYMENT_NOT_SETTLED,PG100579,pay_hwnQYMeXcZJwxB,958.4,Payment was captured but never appeared in any razorpay settlement.
+COD_NOT_REMITTED,PG102702,,958.4,COD order was delivered over 10 days ago but no courier remittance has arrived.
+PAYMENT_WITHOUT_ORDER,PG940139,pay_NTQaxis3kcnGTm,899.0,A successful razorpay payment refers to an order that is not in the store.
+PAID_WITHOUT_PAYMENT,PG103307,,898.5,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAYMENT_NOT_SETTLED,PG103482,pay_ieYje6XD4pm9Cu,898.0,Payment was captured but never appeared in any razorpay settlement.
+COD_NOT_REMITTED,PG104374,,878.4,COD order was delivered over 10 days ago but no courier remittance has arrived.
+PAID_WITHOUT_PAYMENT,PG101724,,809.1,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG101533,,799.2,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG104363,,799.2,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG103488,,799.0,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAYMENT_NOT_SETTLED,PG104059,pay_2N2bhMrvtEzbr5,799.0,Payment was captured but never appeared in any razorpay settlement.
+DUPLICATE_PAYMENT,PG100986,6205587187,719.2,Order was charged more than once; this is a repeat charge on cashfree.
+DUPLICATE_PAYMENT,PG104092,pay_6y7nz8N5RQR7Xd,719.1,Order was charged more than once; this is a repeat charge on razorpay.
+PAID_WITHOUT_PAYMENT,PG100428,,699.0,Store marks this prepaid order as paid but no successful gateway payment exists.
+COD_NOT_REMITTED,PG104273,,678.3,COD order was delivered over 10 days ago but no courier remittance has arrived.
+PAID_WITHOUT_PAYMENT,PG103941,,673.5,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAYMENT_WITHOUT_ORDER,PG986829,pay_Lr9HXVJYqVwKiR,649.0,A successful razorpay payment refers to an order that is not in the store.
+PAYMENT_WITHOUT_ORDER,PG941819,pay_RMwLqHeGLRyMDq,649.0,A successful razorpay payment refers to an order that is not in the store.
+DUPLICATE_PAYMENT,PG100140,pay_Uxf4X8ERz2S3Cf,639.2,Order was charged more than once; this is a repeat charge on razorpay.
+COD_NOT_REMITTED,PG104138,,559.2,COD order was delivered over 10 days ago but no courier remittance has arrived.
+REFUND_FAILED,PG102478,pay_Fs9jQMFXLnCD7h,549.0,"Refund rfnd_fECDNc6adAdP failed, so the customer has not been paid back."
+PAYMENT_NOT_SETTLED,PG101879,9131261832,549.0,Payment was captured but never appeared in any cashfree settlement.
+PAID_WITHOUT_PAYMENT,PG100515,,549.0,Store marks this prepaid order as paid but no successful gateway payment exists.
+COD_NOT_REMITTED,PG104322,,528.2,COD order was delivered over 10 days ago but no courier remittance has arrived.
+PAYMENT_WITHOUT_ORDER,PG950081,pay_KsHhkpVJ2cyANK,499.0,A successful razorpay payment refers to an order that is not in the store.
+PAYMENT_WITHOUT_ORDER,PG914441,pay_CXph9AFMvSvTKw,499.0,A successful razorpay payment refers to an order that is not in the store.
+PAID_WITHOUT_PAYMENT,PG104346,,498.0,Store marks this prepaid order as paid but no successful gateway payment exists.
+REFUND_FAILED,PG104172,pay_axwTPCmaB5UKm8,498.0,"Refund rfnd_mwzgrjmE2YpT failed, so the customer has not been paid back."
+COD_NOT_REMITTED,PG100100,,498.0,COD order was delivered over 10 days ago but no courier remittance has arrived.
+DUPLICATE_PAYMENT,PG101358,pay_WBUsYbjdrcqCCF,460.75,Order was charged more than once; this is a repeat charge on razorpay.
+PAID_WITHOUT_PAYMENT,PG102554,,460.75,Store marks this prepaid order as paid but no successful gateway payment exists.
+REFUND_FAILED,PG101554,pay_hJPJ8Va7zSTgHC,448.2,"Refund rfnd_uXdzDbns9XWt failed, so the customer has not been paid back."
+PAID_WITHOUT_PAYMENT,PG103658,,448.0,Store marks this prepaid order as paid but no successful gateway payment exists.
+DUPLICATE_PAYMENT,PG103869,pay_SsdZwZUdzEJ6u5,423.25,Order was charged more than once; this is a repeat charge on razorpay.
+PAID_WITHOUT_PAYMENT,PG102927,,408.1,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG100421,,398.0,Store marks this prepaid order as paid but no successful gateway payment exists.
+COD_NOT_REMITTED,PG102113,,385.75,COD order was delivered over 10 days ago but no courier remittance has arrived.
+PAID_WITHOUT_PAYMENT,PG104737,,363.1,Store marks this prepaid order as paid but no successful gateway payment exists.
+PAID_WITHOUT_PAYMENT,PG104758,,345.65,Store marks this prepaid order as paid but no successful gateway payment exists.
+BANK_CREDIT_MISMATCH,,84124710,250.0,Bank credited a different amount than the settlement batch UTR919520984634 (difference shown).
+AMOUNT_MISMATCH,PG100578,pay_wQ75QqRqp3UPEB,200.0,Customer paid a different amount than the order total (difference shown).
+AMOUNT_MISMATCH,PG102267,pay_stp83vjUb24swy,200.0,Customer paid a different amount than the order total (difference shown).
+AMOUNT_MISMATCH,PG104207,pay_9cLuWvzasfAPLe,150.0,Customer paid a different amount than the order total (difference shown).
+COD_SHORT_REMITTANCE,PG101333,642491485961,150.0,Bluedart remitted less cash than it collected (shortfall shown).
+COD_SHORT_REMITTANCE,PG104372,716892321711,100.0,Delhivery remitted less cash than it collected (shortfall shown).
+COD_SHORT_REMITTANCE,PG102367,027679918244,100.0,Bluedart remitted less cash than it collected (shortfall shown).
+COD_SHORT_REMITTANCE,PG103199,832420095410,100.0,Bluedart remitted less cash than it collected (shortfall shown).
+COD_SHORT_REMITTANCE,PG103552,629772916169,100.0,Delhivery remitted less cash than it collected (shortfall shown).
+AMOUNT_MISMATCH,PG104690,4956225650,50.0,Customer paid a different amount than the order total (difference shown).
+AMOUNT_MISMATCH,PG100899,pay_XgMy97iRqejNAv,50.0,Customer paid a different amount than the order total (difference shown).
